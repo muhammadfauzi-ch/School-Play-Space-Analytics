@@ -1,0 +1,9 @@
+# Version ranges/locks were not supplied with the original production run.
+# Record exact production versions before claiming bitwise reproduction.
+numpy
+pandas
+opencv-python
+matplotlib
+ultralytics
+scipy
+openpyxl
